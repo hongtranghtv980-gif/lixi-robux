@@ -2,7 +2,7 @@ const $ = s => document.querySelector(s);
 let playerId = null;
 let audioCtx = null;
 let soundEnabled = true;
-let introTimer = null, introSeconds = 1600;
+let introTimer = null, introSeconds = ;
 let youtubePlayer = null, youtubeReady = false, opened = false;
 
 // YouTube music player - hidden background
@@ -11,10 +11,12 @@ window.onYouTubeIframeAPIReady = function () {
   musicBox.id = 'youtubePlayer';
 
   musicBox.style.position = 'fixed';
-  musicBox.style.width = '1px';
-  musicBox.style.height = '1px';
-  musicBox.style.opacity = '0';
-  musicBox.style.pointerEvents = 'none';
+  musicBox.style.position = 'fixed';
+musicBox.style.left = '-9999px';
+musicBox.style.width = '200px';
+musicBox.style.height = '200px';
+musicBox.style.opacity = '0.01';
+musicBox.style.pointerEvents = 'none';
 
   document.body.appendChild(musicBox);
 
