@@ -1,6 +1,9 @@
 const $ = s => document.querySelector(s);
 let playerId = null;
-let audioCtx = null, soundEnabled = true, introTimer = null, introSeconds = 14, youtubePlayer = null, youtubeReady = false, opened = false;
+let audioCtx = null;
+let soundEnabled = true;
+let introTimer = null, introSeconds = 1600;
+let youtubePlayer = null, youtubeReady = false, opened = false;
 
 // YouTube music player - hidden background
 window.onYouTubeIframeAPIReady = function () {
